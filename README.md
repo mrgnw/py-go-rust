@@ -4,7 +4,6 @@ Compare Python, Rust and Go through the same task, side by side.
 
 [**Compare them on the live site →**](https://pygors.xces.workers.dev/compare)
 
-[![CI](https://img.shields.io/github/actions/workflow/status/mrgnw/py-go-rust/ci.yml?branch=main&style=flat&label=CI)](https://github.com/mrgnw/py-go-rust/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/github/license/mrgnw/py-go-rust?style=flat)](LICENSE)
 [![Patterns](https://img.shields.io/badge/patterns-37%20%2B%2013%20algorithms-2563EB?style=flat)](https://pygors.xces.workers.dev/compare)
 [![Live site](https://img.shields.io/badge/live%20site-pygors-2563EB?style=flat)](https://pygors.xces.workers.dev)
